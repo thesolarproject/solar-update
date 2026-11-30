@@ -6,6 +6,7 @@
   <release tag="v0.3" versionName="0.3" versionCode="0" nightly="false" apk="solar-v0.3.apk" variant="universal"/>
   <release tag="v0.2" versionName="0.2" versionCode="0" nightly="false" apk="solar-v0.2.apk" variant="universal"/>
   <release tag="v0.1" versionName="0.1" versionCode="0" nightly="false" apk="solar-v0.1.apk" variant="universal"/>
+  <release tag="20261130-0343" versionName="20261130-0343" versionCode="3636223" nightly="false" apk="solar-20261130-0343.apk" variant="universal"/>
   <release tag="20261129-2223" versionName="20261129-2223" versionCode="3635903" nightly="false" apk="solar-20261129-2223.apk" variant="universal"/>
   <release tag="20261129-2132" versionName="20261129-2132" versionCode="3635852" nightly="false" apk="solar-20261129-2132.apk" variant="universal"/>
   <release tag="20261129-2038" versionName="20261129-2038" versionCode="3635798" nightly="false" apk="solar-20261129-2038.apk" variant="universal"/>
